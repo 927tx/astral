@@ -28,6 +28,7 @@ pub mod rust_magic;
 pub mod rust_padding;
 pub mod screen_text;
 pub mod settings_schema;
+pub mod shrink_wasm;
 pub mod stand_in;
 pub mod studio;
 pub mod test;
