@@ -1,5 +1,5 @@
 channel = "alpha"
-versionCode = 359211
+versionCode = 359212
 apks = ["base.apk"]
 phoenix = true
 supported = true
@@ -13,6 +13,7 @@ propertiesFound = 112
 propertiesExpected = 112
 missingProperties = []
 missingHookAnchors = []
+accessGate = true
 
 [classes]
 GuestHost = true
